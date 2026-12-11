@@ -1,0 +1,18 @@
+# Build output
+build/
+cmake-build-*/
+
+# IDE
+.idea/
+.vscode/
+
+# Firmware artifacts
+*.uf2
+*.elf
+*.bin
+*.hex
+*.map
+*.dis
+
+# OS junk
+.DS_Store
